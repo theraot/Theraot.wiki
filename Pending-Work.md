@@ -1,4 +1,4 @@
-* Update System.Linq.Expressions
+* <strike>Update System.Linq.Expressions</strike>
 * Update System.Numerics.BigInteger
 * Add System.Diagnostics.Contracts.Assume, et al.
 * Complete System.Threading.Tasks.Task (et al: TaskScheduler, TaskFactory)
