@@ -48,7 +48,7 @@ Note 1: `HashSet<T>` is available in .NET 3.5 and even though Theraot.Core adds 
 
 Note 2: Expressions are mostly complete on .NET 2.0 - then in .NET 3.0 you get the framework implementation that supports less types of expressions than Theraot.Core on .NET 2.0.
 
-Note 3: The current implemenation of BigInteger is the old implementation in mono (to which I did contrubute), yet they are using a port from microsoft's code now. Theraot.Core is yet to be updated.
+Note 3: The current implemenation of BigInteger is the old implementation in mono (to which I did contribute), yet they are using a port from Microsoft's code now. Theraot.Core is yet to be updated.
 
 Note 4: `ConditionalWeakTable<TKey, TValue>` implementation will pose problems with complex reference networks. This seems to be a limitation of the the Garbage Collector. I tested an implementation based on Microsoft's code, and the current one based on `Theraot.Collections.ThreadSafe.WeakDictionary<TKey, TValue, TNeedle>` - both has their limitations.
 
