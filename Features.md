@@ -36,7 +36,6 @@ Theraot's Libraries...
     - `System.Lazy<T>` & `System.Lazy<T, TMetadata>`: Done
     - `System.Tuple<*>`: Done
     - `System.WeakReference<T>`: Done
-  - Uses less than 1MB in disk.
   - Keeps a consistent code style in the whole code [See Note 3]
 
 Note 1: `HashSet<T>` is available in .NET 3.5 and even though Theraot.Core adds `ISet<T>` it wont cast to it on .NET 3.5.
