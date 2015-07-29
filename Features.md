@@ -23,16 +23,16 @@ Theraot's Libraries...
     - `System.Runtime.ExceptionServices.ExceptionDispatchInfo`: Done [See Note 5]
     - `System.Threading.Tasks`: Work in progress [Partial implementation on Task branch]
     - `System.Threading.AggregateException`: Done
-    - `System.Therading.CancellationToken`: Done
-    - `System.Therading.CountdownEvent`: Done
-    - `System.Therading.LazyInitializer`: Done
-    - `System.Therading.ManualResetEventSlim`: Done
-    - `System.Therading.ReaderWriterLockSlim`: Done
-    - `System.Therading.SemaphoreSlim`: Done
-    - `System.Therading.SpinLock`: Done
-    - `System.Therading.SpinWait`: Done
-    - `System.Therading.ThreadLocal<T>`: Done
-    - `System.Therading.Volatile`: Done
+    - `System.Threading.CancellationToken`: Done
+    - `System.Threading.CountdownEvent`: Done
+    - `System.Threading.LazyInitializer`: Done
+    - `System.Threading.ManualResetEventSlim`: Done
+    - `System.Threading.ReaderWriterLockSlim`: Done
+    - `System.Threading.SemaphoreSlim`: Done
+    - `System.Threading.SpinLock`: Done
+    - `System.Threading.SpinWait`: Done
+    - `System.Threading.ThreadLocal<T>`: Done
+    - `System.Threading.Volatile`: Done
     - `System.Action<*>`: Done
     - `System.AggregateException`: Done
     - `System.Func<*>`: Done
@@ -91,7 +91,7 @@ This are some parts worth of mention:
     - `GCMonitor`: Allows to get notifications on Garbage Collection. [See Note 1]
     - `NoTrackingThreadLocal<T>` & `TrackingThreadLocal<T>`: The backends for the backport of `System.Threading.ThreadLocal`.
     - `ReentryGuard`: A helper class that allows to protect a code from reentry.
-    - `ThreadinHelper`: Provides unique ids for managed threads, generic `VolatileRead` and *Write, and conditional `SpinWait`. [See Note 2]
+    - `ThreadingHelper`: Provides unique ids for managed threads, generic `VolatileRead` and *Write, and conditional `SpinWait`. [See Note 2]
 
 Note 1: The notifications of `GCMonitor` will run in a dedicated thread, make sure to not waste it's time. It is strongly suggested to use it to start asynchronous operations.
 
