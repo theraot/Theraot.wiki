@@ -14,9 +14,7 @@ There are a few things that are beyond the scope of my work:
 These features are not planned to be added or improved:
 
   - `Environment.SpecialFolder`
-  - `Environment.Is64BitProcess`
   - `Environment.Is64BitOperatingSystem`
-  - `IntPtr` and `UIntPtr` Addition and Subtraction
   - `ServiceInstaller.DelayedAutoStart`
 
 The following are the notable methods that has been added to existing types:
@@ -29,7 +27,9 @@ The following are the notable methods that has been added to existing types:
   - `Stopwatch.Restart` was added in .NET 4.0, use `StopwatchExtensions.Restart` instead.
   - `StringBuilder.Clear` was added in .NET 4.0, use `StringBuilderExtensions.Clear` instead.
 
-Note: the class `ReadOnlyCollection` exists since .NET 2.0, it takes a `IList<T>` instead of `ICollection<T>` and does not implement `IReadOnlyCollection<T>` which was added in .NET 4.5 - the class `ExtendedReadOnlyColletion<T>` aliviates these problems.
+Note 1: the class `ReadOnlyCollection` exists since .NET 2.0, it takes a `IList<T>` instead of `ICollection<T>` and does not implement `IReadOnlyCollection<T>` which was added in .NET 4.5 - the class `ExtendedReadOnlyColletion<T>` aliviates these problems.
+
+Note 2: I have tryied porting to Portable Class Library... the limited reflection left no clear path to port `Linq.Expressions` and the changes in the threading model would require a rewrite of most of the threading related code.
 
 Others:
 
