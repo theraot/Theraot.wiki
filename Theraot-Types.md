@@ -1,0 +1,3 @@
+I intend to provide a guide to use some of the classes that are not part of the BCL but that shipped under the `theraot` namespace because they are used to backport some of the BCL code and they can prove to be useful in other contexts... so would I make them private/internal? Instead they are there to be used... 
+
+- [[Theraot.Collection.ThreadSafe.Mapper]]
