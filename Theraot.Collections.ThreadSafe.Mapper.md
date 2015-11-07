@@ -1,4 +1,4 @@
-`Theraot.Collection.ThreadSafe.Mapper<T>`
+`Theraot.Collections.ThreadSafe.Mapper<T>`
 ---
 
 This class is basically a spread array of capacity = int.MaxValue, although the internal implementation is a "sexdecatree" (that is a n-tree where n = 16). This implementation is not optimized for retrival time, but for perallelism. To access an `Mapper<T>` object by multiple thread no locks are required as internally all operations are atomic, this is archived at the expense of memory space and retrival speed. The `Mapper<T>` is also able to recycle its breanches, making it play well with the garbage collector.
