@@ -15,6 +15,8 @@ The transactions work over `Theraot.Threading.Needles.Transact.Needle`. You can 
 
 You can then execute transactional code over the needles by creating instances of Transact:
 
+    using Theraot.Threading.Needles;
+
     class Program
     {
         public void Main()
