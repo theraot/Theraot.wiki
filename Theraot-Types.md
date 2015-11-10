@@ -3,6 +3,7 @@ I intend to provide a guide to use some of the classes that are not part of the 
 You can use the Test project to get example usages of the library.
 
 - [[Theraot.Collections.Specialized.AVLTree]]
+- [[Theraot.Collections.Specialized.FlagArray]]
 - [[Theraot.Collections.ThreadSafe.ArrayReservoir]]
 - [[Theraot.Collections.ThreadSafe.Mapper]]
 - [[Theraot.Collections.ThreadSafe.WeakDelegateCollection]]
