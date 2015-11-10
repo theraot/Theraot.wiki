@@ -1,4 +1,4 @@
-`Theraot.Threading.TrackingThreadLocal<T>`
+`TrackingThreadLocal<T>`
 ---
 
 This class is the tracking backend for `ThreadLocal`. The internal implementation uses `SafeDictionary<Thread, INeedle<T>>` this means that:
