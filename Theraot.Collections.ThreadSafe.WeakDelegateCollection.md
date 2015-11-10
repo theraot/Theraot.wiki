@@ -1,4 +1,4 @@
-`Theraot.Collections.ThreadSafe.WeakDelegateCollection`
+`WeakDelegateCollection`
 ---
 
 This class does all the heavy work behind `WeakEvent<TEventArgs>`. So all the benefits listed for it - except the easy to use interface - are true for it... noting that WeakDelegateCollection is not generic.
