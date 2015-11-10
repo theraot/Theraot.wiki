@@ -2,4 +2,5 @@
 - [[Features]]
 - [[Limitations]]
 - [[Pending Work]]
+- [[Transactional Memory]]
 - [[Theraot Types]]
