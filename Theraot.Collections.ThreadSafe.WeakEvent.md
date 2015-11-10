@@ -5,4 +5,4 @@ When creating an event in .NET what you are actually doing is creating a list of
 
 Instead you could use `WeakReference` to keep track of the delegates. This is what `WeakEvent` is here to solve.
 
-In addition to the benefits of ``[[Theraot.Collections.ThreadSafe.WeakDelegateCollection]]`, `WeakEvent` provides a simple and easy to use interface to provide weak events.
+In addition to the benefits of [WeakDelegateCollection](../Theraot.Collections.ThreadSafe.WeakDelegateCollection), `WeakEvent` provides a simple and easy to use interface to provide weak events.
