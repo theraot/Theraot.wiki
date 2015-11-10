@@ -1,4 +1,4 @@
-`Theraot.Threading.NoTrackingThreadLocal<T>`
+`NoTrackingThreadLocal<T>`
 ---
 
 This class is the not tracking backend for `ThreadLocal`. The internal implementation uses `LocalDataStoreSlot` this means that:
