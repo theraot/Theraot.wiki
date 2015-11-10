@@ -8,3 +8,4 @@ I intend to provide a guide to use some of the classes that are not part of the 
 - [[Theraot.Collections.Progressor]]
 - [[Theraot.Collections.ProxyObservable]]
 - [[Theraot.Threading.NoTrackingThreadLocal]] & [[Theraot.Threading.TrackingThreadLocal]]
+- [[Theraot.Threading.ReadWriteLock]] (FAT)
