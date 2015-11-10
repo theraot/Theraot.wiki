@@ -1,4 +1,4 @@
-`Theraot.Collections.ProxyObservable<T>`
+`ProxyObservable<T>`
 ---
 
 This class is simply a "hot observable" that delivers what it observes... That is, it implements both `IObservable<T>` and `IObserver<T>` by transfering what it gets from one interface to the other, with no internal cache.
