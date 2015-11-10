@@ -10,5 +10,6 @@ You can use the Test project to get example usages of the library.
 - [[Theraot.Collections.ThreadSafe.WeakEvent]] (FAT)
 - [[Theraot.Collections.Progressor]]
 - [[Theraot.Collections.ProxyObservable]]
+- [[Theraot.Threading.GCMonitor]]
 - [[Theraot.Threading.NoTrackingThreadLocal]] & [[Theraot.Threading.TrackingThreadLocal]]
 - [[Theraot.Threading.ReadWriteLock]] (FAT)
