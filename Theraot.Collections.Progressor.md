@@ -1,4 +1,4 @@
-`Theraot.Collections.ThreadSafe.Progressor<T>`
+`Progressor<T>`
 ---
 
 This class allows to consume the contents of a collection by multiple threads in such way that no item is taken by multiple threads, but without the need of additional coordination between the threads.
