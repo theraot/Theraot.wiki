@@ -5,6 +5,7 @@ Features
 Theraot's Libraries...
 
   - can be built for .NET 2.0, 3.0, 3.5, 4.0 and 4.5 with the help of conditional compilation to keep only the required code for the particular version.
+  - allow the use of linq, extension methods, and async / await in all .NET versions.
   - includes (among others) the following types to be used in old versions of .NET back to .NET 2.0:
     - `System.Collections.Concurrent.ConcurrentDictionary<TKey, TValue>`: Done
     - `System.Collections.Concurrent...`: Pending
@@ -21,7 +22,7 @@ Theraot's Libraries...
     - `System.Runtime.CompilerServices.ExtensionAttribute`: Done
     - `System.Runtime.CompilerServices.ConditionalWeakTable<TKey, TValue>`: Done [See Note 4]
     - `System.Runtime.ExceptionServices.ExceptionDispatchInfo`: Done [See Note 5]
-    - `System.Threading.Tasks`: Work in progress [Partial implementation on Task branch]
+    - `System.Threading.Tasks`: Done
     - `System.Threading.AggregateException`: Done
     - `System.Threading.CancellationToken`: Done
     - `System.Threading.CountdownEvent`: Done
