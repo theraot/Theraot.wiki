@@ -1,8 +1,8 @@
 * <strike>Update System.Linq.Expressions</strike>
 * <strike>Update System.Numerics.BigInteger</strike>
 * Add System.Diagnostics.Contracts.Assume, et al.
-* Complete System.Threading.Tasks.Task (et al: TaskScheduler, TaskFactory)
-  * Complete System.Threading.SemaphoreSlim (add Task support)
+* <strike>Complete System.Threading.Tasks.Task (et al: TaskScheduler, TaskFactory)</strike>
+  * <strike>Complete System.Threading.SemaphoreSlim (add Task support)<strike>
   * Improve System.Threading.Tasks.ThreadPoolTaskScheduler
   * Improve Theraot.Threading.ReentryGuard
   * Update corresponding Tests
@@ -10,4 +10,4 @@
 
 ---
 
-Currently the backport of Task doens't support Continuations nor aggregate Waiting. There is no support of Async either.
+Currently async / await are working in all .NET versions
