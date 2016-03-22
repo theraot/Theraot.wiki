@@ -26,6 +26,7 @@ The following are the notable methods that has been added to existing types:
   - `String.Concat` and `String.Join` has new overloads in .NET 4.0, use `StringHelper.Concat` and `StringHelper.Join` instead.
   - `Stopwatch.Restart` was added in .NET 4.0, use `StopwatchExtensions.Restart` instead.
   - `StringBuilder.Clear` was added in .NET 4.0, use `StringBuilderExtensions.Clear` instead.
+  - Some methods were added to `Task` in .NET 4.0, use `TaskEx` instead. `TaskEx` has been made available in all .NET versions and is kept consistent with OmerMor/AsyncBridge and the Async CTP.
 
 Note 1: the class `ReadOnlyCollection` exists since .NET 2.0, it takes a `IList<T>` instead of `ICollection<T>` and does not implement `IReadOnlyCollection<T>` which was added in .NET 4.5 - the class `ExtendedReadOnlyColletion<T>` aliviates these problems.
 
