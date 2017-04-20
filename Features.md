@@ -8,7 +8,7 @@ Theraot's Libraries...
   - allow the use of linq, extension methods, and async / await in all .NET versions.
   - includes (among others) the following types to be used in old versions of .NET back to .NET 2.0:
     - `System.Collections.Concurrent.ConcurrentDictionary<TKey, TValue>`: Done
-    - `System.Collections.Concurrent...`: Pending
+    - `System.Collections.Concurrent...`: Done
     - `System.Collections.Generic.HashSet<T>`: Done [See Note 1]
     - `System.Collections.Generic.SortedSet<T>`: Done
     - `System.Collections.Linq`: Up to .NET 3.5
@@ -23,6 +23,7 @@ Theraot's Libraries...
     - `System.Runtime.CompilerServices.ConditionalWeakTable<TKey, TValue>`: Done [See Note 4]
     - `System.Runtime.ExceptionServices.ExceptionDispatchInfo`: Done [See Note 5]
     - `System.Threading.Tasks`: Done
+    - `System.Threading.Tasks.ValueTask`: Done
     - `System.Threading.AggregateException`: Done
     - `System.Threading.CancellationToken`: Done
     - `System.Threading.CountdownEvent`: Done
@@ -42,6 +43,7 @@ Theraot's Libraries...
     - `System.Progress<T>`: Done
     - `System.Lazy<T>` & `System.Lazy<T, TMetadata>`: Done
     - `System.Tuple<*>`: Done
+    - `System.ValueTuple<*>:` Done
     - `System.WeakReference<T>`: Done
   - Keeps a consistent code style in the whole code [See Note 6]
 
